@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="miuix_appcompat_action_bar_subtitle_bg_end_margin">5.899994dp</dimen>
+    <dimen name="miuix_preference_item_padding_end">29.099976dp</dimen>
+    <dimen name="miuix_preference_item_padding_start">29.099976dp</dimen>
+    <dimen name="miuix_preference_item_radio_padding_start">29.099976dp</dimen>
+    <dimen name="miuix_preference_item_seekbar_icon_height">23.269989dp</dimen>
+    <dimen name="miuix_preference_item_seekbar_icon_margin_end">11.639984dp</dimen>
+    <dimen name="miuix_preference_item_seekbar_icon_width">23.269989dp</dimen>
+    <dimen name="miuix_preference_item_seekbar_padding_bottom">4.3599854dp</dimen>
+    <dimen name="miuix_preference_item_seekbar_padding_top">12.359985dp</dimen>
+    <dimen name="miuix_preference_item_seekbar_parent_padding_bottom">14.179993dp</dimen>
+    <dimen name="miuix_preference_item_seekbar_parent_padding_top">14.179993dp</dimen>
+</resources>

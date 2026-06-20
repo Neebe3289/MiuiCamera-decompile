@@ -1,0 +1,23 @@
+version: 3.0.2
+apkFileName: MiuiCamera.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 28
+  targetSdkVersion: 29
+versionInfo:
+  versionCode: 430020308
+  versionName: 4.3.002030.8
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- jpg
+- mp4
+- ogg
+- png
+- so
+- webp
+- assets/authpack/authpack.bin
+- assets/empty.tar.gzaa
